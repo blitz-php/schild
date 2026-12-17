@@ -18,7 +18,7 @@
     "require": {
         "php": "^8.2",
         "blitz-php/wolke": "^1.3",
-        "phpmailer/phpmailer": "^6.12",
+        "phpmailer/phpmailer": "^6.12 || ^7.0",
         "blitz-php/parametres": "^1.4"
     },
     "require-dev": {
