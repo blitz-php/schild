@@ -25,7 +25,7 @@
         "blitz-php/coding-standard": "^1.6",
         "blitz-php/framework": "^1.0",
         "firebase/php-jwt": "^7.1.0",
-        "phpstan/phpstan": "^1.12.33",
+        "phpstan/phpstan": "^1.12.33 || ^2.0.0",
         "blitz-php/spec": "^1.0"
     },
     "suggest": {
